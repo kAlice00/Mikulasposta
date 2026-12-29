@@ -1,3 +1,24 @@
 .bdy{
     background-color: antiquewhite;
 }
+
+.fejléc{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+}
+h1{
+    color: brown;
+    font-size: 50px;
+}
+.szoveg{
+    font-size: 15px;
+}
+
+.kep{
+    height: 300px;
+}
+
+.linkEgy{
+    color: green;
+    margin-right: 10px;
+}
