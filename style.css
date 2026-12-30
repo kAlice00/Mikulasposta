@@ -5,16 +5,17 @@
 
 .fejléc{
     font-family: 'Courier New', Courier, monospace;
-    font-size: 15px;
+    font-size: 20px;
     margin-top: 10px;
 }
-h1{
+.miku{
     color: brown;
-    font-size: 50px;
+    font-size: 60px;
 }
 .szoveg{
-    font-size: 15px;
+    font-size: 20px;
 }
+
 
 .kep{
     height: 300px;
@@ -28,8 +29,43 @@ h1{
 table,tr{
     margin-bottom: 50px;
     background-color: rgb(255, 255, 255);
-}
+    
+} 
     
 .asztal2{
     background-color: burlywood;
+}
+.asztalSzo{
+    margin-left: 50px;
+}
+.asztalink{
+    margin-left: 50px;
+    color: green;
+}
+
+.keszitet{
+    font-size: 20px;
+}
+
+.kepLink{
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 3px;
+}
+.zold{
+    color: green;
+    background-color: rgb(192, 221, 192);
+    border-radius: 3px;
+}
+.feher{
+    background-color: rgb(255, 255, 255);
+    border-radius: 3px;
+}
+.sarga{
+    background-color: rgb(255, 200, 0);
+    border-radius: 3px;
+}
+.pirosVonal{
+    color: brown;    
 }
