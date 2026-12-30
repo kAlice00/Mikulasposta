@@ -2,9 +2,11 @@
     background-color: antiquewhite;
 }
 
+
 .fejléc{
     font-family: 'Courier New', Courier, monospace;
     font-size: 15px;
+    margin-top: 10px;
 }
 h1{
     color: brown;
@@ -16,9 +18,18 @@ h1{
 
 .kep{
     height: 300px;
+    margin-right: 50px;
 }
 
 .linkEgy{
     color: green;
     margin-right: 10px;
+}
+table,tr{
+    margin-bottom: 50px;
+    background-color: rgb(255, 255, 255);
+}
+    
+.asztal2{
+    background-color: burlywood;
 }
